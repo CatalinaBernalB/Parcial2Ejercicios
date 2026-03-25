@@ -1,0 +1,273 @@
+2026-03-13 14:25:44.796  INFO 19268 --- [back] [main] com.example.demo.DemoApplication         : Starting DemoApplication using Java 17.0.11 with PID 19268 (F:\Universidad\Docencia ICESI\Computación en Internet 2\2026 01\jpa-pre-parcial\target\classes started by Kelocoes in F:\Universidad\Docencia ICESI\Computación en Internet 2\2026 01\jpa-pre-parcial)
+2026-03-13 14:25:44.799  INFO 19268 --- [back] [main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-03-13 14:28:33.085  INFO 7108 --- [back] [main] com.example.demo.DemoApplication         : Starting DemoApplication using Java 17.0.11 with PID 7108 (F:\Universidad\Docencia ICESI\Computación en Internet 2\2026 01\jpa-pre-parcial\target\classes started by Kelocoes in F:\Universidad\Docencia ICESI\Computación en Internet 2\2026 01\jpa-pre-parcial)
+2026-03-13 14:28:33.088  INFO 7108 --- [back] [main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-03-13 14:28:33.465  INFO 7108 --- [back] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-13 14:28:33.481  INFO 7108 --- [back] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 JPA repository interfaces.
+2026-03-13 14:28:33.812  INFO 7108 --- [back] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8082 (http)
+2026-03-13 14:28:33.822  INFO 7108 --- [back] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-13 14:28:33.822  INFO 7108 --- [back] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-13 14:28:33.877  INFO 7108 --- [back] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 755 ms
+2026-03-13 14:28:33.996  INFO 7108 --- [back] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-13 14:28:34.039  INFO 7108 --- [back] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-13 14:28:34.391  INFO 7108 --- [back] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-13 14:28:34.418  INFO 7108 --- [back] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-13 14:28:34.554  INFO 7108 --- [back] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@70485aa
+2026-03-13 14:28:34.556  INFO 7108 --- [back] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-13 14:28:34.583  WARN 7108 --- [back] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-13 14:28:34.602  INFO 7108 --- [back] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/test-jpa]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.3
+	Default catalog/schema: test-jpa/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-13 14:28:35.274  INFO 7108 --- [back] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-13 14:28:35.394  INFO 7108 --- [back] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-13 14:28:35.426  WARN 7108 --- [back] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-13 14:28:35.617  INFO 7108 --- [back] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:postgresql://localhost:5432/test-jpa'
+2026-03-13 14:28:35.674  INFO 7108 --- [back] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8082 (http) with context path '/compunet2-2026'
+2026-03-13 14:28:35.679  INFO 7108 --- [back] [main] com.example.demo.DemoApplication         : Started DemoApplication in 2.924 seconds (process running for 3.238)
+2026-03-13 14:35:42.616  INFO 7108 --- [back] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-13 14:35:42.711  INFO 7108 --- [back] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-13 14:35:42.713  INFO 7108 --- [back] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-13 14:35:42.735  INFO 7108 --- [back] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-13 14:35:42.737  INFO 7108 --- [back] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-03-25 14:32:27.894  INFO 11572 --- [demo] [main] com.example.demo.DemoApplication         : Starting DemoApplication using Java 21.0.2 with PID 11572 (C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main\target\classes started by catal in C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main)
+2026-03-25 14:32:27.908  INFO 11572 --- [demo] [main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-03-25 14:32:28.482  INFO 11572 --- [demo] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-25 14:32:28.532  INFO 11572 --- [demo] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 0 JPA repository interfaces.
+2026-03-25 14:32:29.110  INFO 11572 --- [demo] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8085 (http)
+2026-03-25 14:32:29.142  INFO 11572 --- [demo] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-25 14:32:29.143  INFO 11572 --- [demo] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-25 14:32:29.207  INFO 11572 --- [demo] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1250 ms
+2026-03-25 14:32:29.369  INFO 11572 --- [demo] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-25 14:32:29.424  INFO 11572 --- [demo] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-25 14:32:30.003  INFO 11572 --- [demo] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-25 14:32:30.064  INFO 11572 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-25 14:32:30.255  INFO 11572 --- [demo] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:db-pre-parcial user=POSTGRES
+2026-03-25 14:32:30.255  INFO 11572 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-25 14:32:30.324  INFO 11572 --- [demo] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:db-pre-parcial]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: DB-PRE-PARCIAL/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-25 14:32:31.251  INFO 11572 --- [demo] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-25 14:32:31.343  INFO 11572 --- [demo] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-25 14:32:31.410  WARN 11572 --- [demo] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-25 14:32:31.755  INFO 11572 --- [demo] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:db-pre-parcial'
+2026-03-25 14:32:31.793  WARN 11572 --- [demo] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourceInitializationAutoConfiguration.class]: Failed to execute SQL script statement #1 of file [C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main\target\classes\data.sql]: INSERT INTO deliveries (id, tracking_code, status, destination, assigned_at, drone_id) VALUES (1, 'DEL-2026-0001', 'COMPLETED', 'Calle 10 # 20-30', '2026-03-13 08:00:00', 1), (2, 'DEL-2026-0002', 'IN_PROGRESS', 'Avenida 6N # 14-22', '2026-03-13 09:10:00', 2), (3, 'DEL-2026-0003', 'COMPLETED', 'Cra 80 # 5-11', '2026-03-13 10:15:00', 1), (4, 'DEL-2026-0004', 'PENDING', 'Calle 45 # 30-18', '2026-03-13 11:20:00', 2), (5, 'DEL-2026-0005', 'COMPLETED', 'Carrera 56 # 8-40', '2026-03-13 12:05:00', 4), (6, 'DEL-2026-0006', 'IN_PROGRESS', 'Calle 70 # 12-90', '2026-03-13 12:40:00', 4), (7, 'DEL-2026-0007', 'PENDING', 'Avenida 3 # 22-15', '2026-03-13 13:00:00', 5), (8, 'DEL-2026-0008', 'COMPLETED', 'Calle 16 # 101-09', '2026-03-13 13:25:00', 1)
+2026-03-25 14:32:31.797  INFO 11572 --- [demo] [main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-25 14:32:31.822  INFO 11572 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-25 14:32:31.827  INFO 11572 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-03-25 14:32:31.831  INFO 11572 --- [demo] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-03-25 14:32:31.848  INFO 11572 --- [demo] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-03-25 14:32:31.867 ERROR 11572 --- [demo] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourceInitializationAutoConfiguration.class]: Failed to execute SQL script statement #1 of file [C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main\target\classes\data.sql]: INSERT INTO deliveries (id, tracking_code, status, destination, assigned_at, drone_id) VALUES (1, 'DEL-2026-0001', 'COMPLETED', 'Calle 10 # 20-30', '2026-03-13 08:00:00', 1), (2, 'DEL-2026-0002', 'IN_PROGRESS', 'Avenida 6N # 14-22', '2026-03-13 09:10:00', 2), (3, 'DEL-2026-0003', 'COMPLETED', 'Cra 80 # 5-11', '2026-03-13 10:15:00', 1), (4, 'DEL-2026-0004', 'PENDING', 'Calle 45 # 30-18', '2026-03-13 11:20:00', 2), (5, 'DEL-2026-0005', 'COMPLETED', 'Carrera 56 # 8-40', '2026-03-13 12:05:00', 4), (6, 'DEL-2026-0006', 'IN_PROGRESS', 'Calle 70 # 12-90', '2026-03-13 12:40:00', 4), (7, 'DEL-2026-0007', 'PENDING', 'Avenida 3 # 22-15', '2026-03-13 13:00:00', 5), (8, 'DEL-2026-0008', 'COMPLETED', 'Calle 16 # 101-09', '2026-03-13 13:25:00', 1)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1817) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:603) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:994) ~[spring-context-7.0.5.jar:7.0.5]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.5.jar:7.0.5]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.3.jar:4.0.3]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.3.jar:4.0.3]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.3.jar:4.0.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.3.jar:4.0.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.3.jar:4.0.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.3.jar:4.0.3]
+	at com.example.demo.DemoApplication.main(DemoApplication.java:10) ~[classes/:na]
+Caused by: org.springframework.jdbc.datasource.init.ScriptStatementFailedException: Failed to execute SQL script statement #1 of file [C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main\target\classes\data.sql]: INSERT INTO deliveries (id, tracking_code, status, destination, assigned_at, drone_id) VALUES (1, 'DEL-2026-0001', 'COMPLETED', 'Calle 10 # 20-30', '2026-03-13 08:00:00', 1), (2, 'DEL-2026-0002', 'IN_PROGRESS', 'Avenida 6N # 14-22', '2026-03-13 09:10:00', 2), (3, 'DEL-2026-0003', 'COMPLETED', 'Cra 80 # 5-11', '2026-03-13 10:15:00', 1), (4, 'DEL-2026-0004', 'PENDING', 'Calle 45 # 30-18', '2026-03-13 11:20:00', 2), (5, 'DEL-2026-0005', 'COMPLETED', 'Carrera 56 # 8-40', '2026-03-13 12:05:00', 4), (6, 'DEL-2026-0006', 'IN_PROGRESS', 'Calle 70 # 12-90', '2026-03-13 12:40:00', 4), (7, 'DEL-2026-0007', 'PENDING', 'Avenida 3 # 22-15', '2026-03-13 13:00:00', 5), (8, 'DEL-2026-0008', 'COMPLETED', 'Calle 16 # 101-09', '2026-03-13 13:25:00', 1)
+	at org.springframework.jdbc.datasource.init.ScriptUtils.executeSqlScript(ScriptUtils.java:293) ~[spring-jdbc-7.0.5.jar:7.0.5]
+	at org.springframework.jdbc.datasource.init.ResourceDatabasePopulator.populate(ResourceDatabasePopulator.java:254) ~[spring-jdbc-7.0.5.jar:7.0.5]
+	at org.springframework.jdbc.datasource.init.DatabasePopulatorUtils.execute(DatabasePopulatorUtils.java:54) ~[spring-jdbc-7.0.5.jar:7.0.5]
+	at org.springframework.boot.jdbc.init.DataSourceScriptDatabaseInitializer.runScripts(DataSourceScriptDatabaseInitializer.java:87) ~[spring-boot-jdbc-4.0.3.jar:4.0.3]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.runScripts(AbstractScriptDatabaseInitializer.java:159) ~[spring-boot-sql-4.0.3.jar:4.0.3]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.applyScripts(AbstractScriptDatabaseInitializer.java:120) ~[spring-boot-sql-4.0.3.jar:4.0.3]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.applyDataScripts(AbstractScriptDatabaseInitializer.java:113) ~[spring-boot-sql-4.0.3.jar:4.0.3]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.initializeDatabase(AbstractScriptDatabaseInitializer.java:88) ~[spring-boot-sql-4.0.3.jar:4.0.3]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.afterPropertiesSet(AbstractScriptDatabaseInitializer.java:77) ~[spring-boot-sql-4.0.3.jar:4.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1864) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1813) ~[spring-beans-7.0.5.jar:7.0.5]
+	... 18 common frames omitted
+Caused by: org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "DELIVERIES" no encontrada
+Table "DELIVERIES" not found; SQL statement:
+INSERT INTO deliveries (id, tracking_code, status, destination, assigned_at, drone_id) VALUES (1, 'DEL-2026-0001', 'COMPLETED', 'Calle 10 # 20-30', '2026-03-13 08:00:00', 1), (2, 'DEL-2026-0002', 'IN_PROGRESS', 'Avenida 6N # 14-22', '2026-03-13 09:10:00', 2), (3, 'DEL-2026-0003', 'COMPLETED', 'Cra 80 # 5-11', '2026-03-13 10:15:00', 1), (4, 'DEL-2026-0004', 'PENDING', 'Calle 45 # 30-18', '2026-03-13 11:20:00', 2), (5, 'DEL-2026-0005', 'COMPLETED', 'Carrera 56 # 8-40', '2026-03-13 12:05:00', 4), (6, 'DEL-2026-0006', 'IN_PROGRESS', 'Calle 70 # 12-90', '2026-03-13 12:40:00', 4), (7, 'DEL-2026-0007', 'PENDING', 'Avenida 3 # 22-15', '2026-03-13 13:00:00', 5), (8, 'DEL-2026-0008', 'COMPLETED', 'Calle 16 # 101-09', '2026-03-13 13:25:00', 1) [42102-240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:514) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.get(DbException.java:223) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.get(DbException.java:199) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.getTableOrViewNotFoundDbException(Parser.java:8049) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.getTableOrViewNotFoundDbException(Parser.java:8020) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.readTableOrView(Parser.java:7999) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.readTableOrView(Parser.java:7961) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parseInsert(Parser.java:1524) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parsePrepared(Parser.java:701) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parse(Parser.java:584) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parse(Parser.java:559) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.prepareCommand(Parser.java:487) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.engine.SessionLocal.prepareLocal(SessionLocal.java:647) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.engine.SessionLocal.prepareCommand(SessionLocal.java:563) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcConnection.prepareCommand(JdbcConnection.java:1160) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:245) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231) ~[h2-2.4.240.jar:2.4.240]
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-7.0.2.jar:na]
+	at org.springframework.jdbc.datasource.init.ScriptUtils.executeSqlScript(ScriptUtils.java:261) ~[spring-jdbc-7.0.5.jar:7.0.5]
+	... 28 common frames omitted
+
+2026-03-25 14:38:57.059  INFO 6416 --- [demo] [main] com.example.demo.DemoApplication         : Starting DemoApplication using Java 21.0.2 with PID 6416 (C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main\target\classes started by catal in C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main)
+2026-03-25 14:38:57.063  INFO 6416 --- [demo] [main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-03-25 14:38:57.679  INFO 6416 --- [demo] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-25 14:38:57.715  INFO 6416 --- [demo] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 0 JPA repository interfaces.
+2026-03-25 14:38:58.255  INFO 6416 --- [demo] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8085 (http)
+2026-03-25 14:38:58.280  INFO 6416 --- [demo] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-25 14:38:58.280  INFO 6416 --- [demo] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-25 14:38:58.343  INFO 6416 --- [demo] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1232 ms
+2026-03-25 14:38:58.539  INFO 6416 --- [demo] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-25 14:38:58.583  INFO 6416 --- [demo] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-25 14:38:59.104  INFO 6416 --- [demo] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-25 14:38:59.143  INFO 6416 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-25 14:38:59.318  INFO 6416 --- [demo] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:db-pre-parcial user=POSTGRES
+2026-03-25 14:38:59.318  INFO 6416 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-25 14:38:59.389  INFO 6416 --- [demo] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:db-pre-parcial]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: DB-PRE-PARCIAL/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-25 14:39:00.381  INFO 6416 --- [demo] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-25 14:39:00.441  INFO 6416 --- [demo] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-25 14:39:00.494  WARN 6416 --- [demo] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-25 14:39:00.798  INFO 6416 --- [demo] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:db-pre-parcial'
+2026-03-25 14:39:00.823  WARN 6416 --- [demo] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourceInitializationAutoConfiguration.class]: Failed to execute SQL script statement #1 of file [C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main\target\classes\data.sql]: INSERT INTO deliveries (id, tracking_code, status, destination, assigned_at, drone_id) VALUES (1, 'DEL-2026-0001', 'COMPLETED', 'Calle 10 # 20-30', '2026-03-13 08:00:00', 1), (2, 'DEL-2026-0002', 'IN_PROGRESS', 'Avenida 6N # 14-22', '2026-03-13 09:10:00', 2), (3, 'DEL-2026-0003', 'COMPLETED', 'Cra 80 # 5-11', '2026-03-13 10:15:00', 1), (4, 'DEL-2026-0004', 'PENDING', 'Calle 45 # 30-18', '2026-03-13 11:20:00', 2), (5, 'DEL-2026-0005', 'COMPLETED', 'Carrera 56 # 8-40', '2026-03-13 12:05:00', 4), (6, 'DEL-2026-0006', 'IN_PROGRESS', 'Calle 70 # 12-90', '2026-03-13 12:40:00', 4), (7, 'DEL-2026-0007', 'PENDING', 'Avenida 3 # 22-15', '2026-03-13 13:00:00', 5), (8, 'DEL-2026-0008', 'COMPLETED', 'Calle 16 # 101-09', '2026-03-13 13:25:00', 1)
+2026-03-25 14:39:00.825  INFO 6416 --- [demo] [main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-25 14:39:00.830  INFO 6416 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-25 14:39:00.836  INFO 6416 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-03-25 14:39:00.840  INFO 6416 --- [demo] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-03-25 14:39:00.849  INFO 6416 --- [demo] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-03-25 14:39:00.861 ERROR 6416 --- [demo] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourceInitializationAutoConfiguration.class]: Failed to execute SQL script statement #1 of file [C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main\target\classes\data.sql]: INSERT INTO deliveries (id, tracking_code, status, destination, assigned_at, drone_id) VALUES (1, 'DEL-2026-0001', 'COMPLETED', 'Calle 10 # 20-30', '2026-03-13 08:00:00', 1), (2, 'DEL-2026-0002', 'IN_PROGRESS', 'Avenida 6N # 14-22', '2026-03-13 09:10:00', 2), (3, 'DEL-2026-0003', 'COMPLETED', 'Cra 80 # 5-11', '2026-03-13 10:15:00', 1), (4, 'DEL-2026-0004', 'PENDING', 'Calle 45 # 30-18', '2026-03-13 11:20:00', 2), (5, 'DEL-2026-0005', 'COMPLETED', 'Carrera 56 # 8-40', '2026-03-13 12:05:00', 4), (6, 'DEL-2026-0006', 'IN_PROGRESS', 'Calle 70 # 12-90', '2026-03-13 12:40:00', 4), (7, 'DEL-2026-0007', 'PENDING', 'Avenida 3 # 22-15', '2026-03-13 13:00:00', 5), (8, 'DEL-2026-0008', 'COMPLETED', 'Calle 16 # 101-09', '2026-03-13 13:25:00', 1)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1817) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:603) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:994) ~[spring-context-7.0.5.jar:7.0.5]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.5.jar:7.0.5]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.3.jar:4.0.3]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.3.jar:4.0.3]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.3.jar:4.0.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.3.jar:4.0.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.3.jar:4.0.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.3.jar:4.0.3]
+	at com.example.demo.DemoApplication.main(DemoApplication.java:10) ~[classes/:na]
+Caused by: org.springframework.jdbc.datasource.init.ScriptStatementFailedException: Failed to execute SQL script statement #1 of file [C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main\target\classes\data.sql]: INSERT INTO deliveries (id, tracking_code, status, destination, assigned_at, drone_id) VALUES (1, 'DEL-2026-0001', 'COMPLETED', 'Calle 10 # 20-30', '2026-03-13 08:00:00', 1), (2, 'DEL-2026-0002', 'IN_PROGRESS', 'Avenida 6N # 14-22', '2026-03-13 09:10:00', 2), (3, 'DEL-2026-0003', 'COMPLETED', 'Cra 80 # 5-11', '2026-03-13 10:15:00', 1), (4, 'DEL-2026-0004', 'PENDING', 'Calle 45 # 30-18', '2026-03-13 11:20:00', 2), (5, 'DEL-2026-0005', 'COMPLETED', 'Carrera 56 # 8-40', '2026-03-13 12:05:00', 4), (6, 'DEL-2026-0006', 'IN_PROGRESS', 'Calle 70 # 12-90', '2026-03-13 12:40:00', 4), (7, 'DEL-2026-0007', 'PENDING', 'Avenida 3 # 22-15', '2026-03-13 13:00:00', 5), (8, 'DEL-2026-0008', 'COMPLETED', 'Calle 16 # 101-09', '2026-03-13 13:25:00', 1)
+	at org.springframework.jdbc.datasource.init.ScriptUtils.executeSqlScript(ScriptUtils.java:293) ~[spring-jdbc-7.0.5.jar:7.0.5]
+	at org.springframework.jdbc.datasource.init.ResourceDatabasePopulator.populate(ResourceDatabasePopulator.java:254) ~[spring-jdbc-7.0.5.jar:7.0.5]
+	at org.springframework.jdbc.datasource.init.DatabasePopulatorUtils.execute(DatabasePopulatorUtils.java:54) ~[spring-jdbc-7.0.5.jar:7.0.5]
+	at org.springframework.boot.jdbc.init.DataSourceScriptDatabaseInitializer.runScripts(DataSourceScriptDatabaseInitializer.java:87) ~[spring-boot-jdbc-4.0.3.jar:4.0.3]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.runScripts(AbstractScriptDatabaseInitializer.java:159) ~[spring-boot-sql-4.0.3.jar:4.0.3]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.applyScripts(AbstractScriptDatabaseInitializer.java:120) ~[spring-boot-sql-4.0.3.jar:4.0.3]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.applyDataScripts(AbstractScriptDatabaseInitializer.java:113) ~[spring-boot-sql-4.0.3.jar:4.0.3]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.initializeDatabase(AbstractScriptDatabaseInitializer.java:88) ~[spring-boot-sql-4.0.3.jar:4.0.3]
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.afterPropertiesSet(AbstractScriptDatabaseInitializer.java:77) ~[spring-boot-sql-4.0.3.jar:4.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1864) ~[spring-beans-7.0.5.jar:7.0.5]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1813) ~[spring-beans-7.0.5.jar:7.0.5]
+	... 18 common frames omitted
+Caused by: org.h2.jdbc.JdbcSQLIntegrityConstraintViolationException: Violación de una restricción de Integridad Referencial: "FK4LQ7DETHSMML2X0UQMOVWOP99: PUBLIC.DELIVERIES FOREIGN KEY(DRONE_ID) REFERENCES PUBLIC.DRONES(ID) (CAST(1 AS BIGINT))"
+Referential integrity constraint violation: "FK4LQ7DETHSMML2X0UQMOVWOP99: PUBLIC.DELIVERIES FOREIGN KEY(DRONE_ID) REFERENCES PUBLIC.DRONES(ID) (CAST(1 AS BIGINT))"; SQL statement:
+INSERT INTO deliveries (id, tracking_code, status, destination, assigned_at, drone_id) VALUES (1, 'DEL-2026-0001', 'COMPLETED', 'Calle 10 # 20-30', '2026-03-13 08:00:00', 1), (2, 'DEL-2026-0002', 'IN_PROGRESS', 'Avenida 6N # 14-22', '2026-03-13 09:10:00', 2), (3, 'DEL-2026-0003', 'COMPLETED', 'Cra 80 # 5-11', '2026-03-13 10:15:00', 1), (4, 'DEL-2026-0004', 'PENDING', 'Calle 45 # 30-18', '2026-03-13 11:20:00', 2), (5, 'DEL-2026-0005', 'COMPLETED', 'Carrera 56 # 8-40', '2026-03-13 12:05:00', 4), (6, 'DEL-2026-0006', 'IN_PROGRESS', 'Calle 70 # 12-90', '2026-03-13 12:40:00', 4), (7, 'DEL-2026-0007', 'PENDING', 'Avenida 3 # 22-15', '2026-03-13 13:00:00', 5), (8, 'DEL-2026-0008', 'COMPLETED', 'Calle 16 # 101-09', '2026-03-13 13:25:00', 1) [23506-240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:520) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.get(DbException.java:223) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.get(DbException.java:199) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.constraint.ConstraintReferential.checkRowOwnTable(ConstraintReferential.java:309) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.constraint.ConstraintReferential.checkRow(ConstraintReferential.java:250) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.table.Table.fireConstraints(Table.java:1208) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.table.Table.fireAfterRow(Table.java:1226) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.dml.Insert.insertRows(Insert.java:188) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.dml.Insert.update(Insert.java:135) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.dml.DataChangeStatement.update(DataChangeStatement.java:77) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.CommandContainer.update(CommandContainer.java:139) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Command.executeUpdate(Command.java:306) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Command.executeUpdate(Command.java:250) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:262) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231) ~[h2-2.4.240.jar:2.4.240]
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-7.0.2.jar:na]
+	at org.springframework.jdbc.datasource.init.ScriptUtils.executeSqlScript(ScriptUtils.java:261) ~[spring-jdbc-7.0.5.jar:7.0.5]
+	... 28 common frames omitted
+
+2026-03-25 14:42:28.358  INFO 22768 --- [demo] [main] com.example.demo.DemoApplication         : Starting DemoApplication using Java 21.0.2 with PID 22768 (C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main\target\classes started by catal in C:\Users\catal\Downloads\pre-parcial-jpa-CatalinaBernalB-main\pre-parcial-jpa-CatalinaBernalB-main)
+2026-03-25 14:42:28.362  INFO 22768 --- [demo] [main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-03-25 14:42:28.916  INFO 22768 --- [demo] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-25 14:42:28.953  INFO 22768 --- [demo] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 0 JPA repository interfaces.
+2026-03-25 14:42:29.429  INFO 22768 --- [demo] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8085 (http)
+2026-03-25 14:42:29.448  INFO 22768 --- [demo] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-25 14:42:29.449  INFO 22768 --- [demo] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-25 14:42:29.518  INFO 22768 --- [demo] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1109 ms
+2026-03-25 14:42:29.723  INFO 22768 --- [demo] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-25 14:42:29.795  INFO 22768 --- [demo] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-25 14:42:30.316  INFO 22768 --- [demo] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-25 14:42:30.354  INFO 22768 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-25 14:42:30.512  INFO 22768 --- [demo] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:db-pre-parcial user=POSTGRES
+2026-03-25 14:42:30.513  INFO 22768 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-25 14:42:30.558  INFO 22768 --- [demo] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:db-pre-parcial]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: DB-PRE-PARCIAL/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-25 14:42:31.584  INFO 22768 --- [demo] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-25 14:42:31.631  INFO 22768 --- [demo] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-25 14:42:31.687  WARN 22768 --- [demo] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-25 14:42:32.013  INFO 22768 --- [demo] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:db-pre-parcial'
+2026-03-25 14:42:32.114  INFO 22768 --- [demo] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8085 (http) with context path '/pre-parcial'
+2026-03-25 14:42:32.114  INFO 22768 --- [demo] [main] com.example.demo.DemoApplication         : Started DemoApplication in 4.265 seconds (process running for 4.632)
+2026-03-25 14:43:11.420  INFO 22768 --- [demo] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-25 14:43:11.430  INFO 22768 --- [demo] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-25 14:43:11.436  INFO 22768 --- [demo] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-25 14:43:11.448  INFO 22768 --- [demo] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-25 14:43:11.450  INFO 22768 --- [demo] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
